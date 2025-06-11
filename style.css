@@ -12,6 +12,9 @@ body {
     overflow-x: hidden;
 }
 
+ul {
+    margin-right: 2rem;
+}
 /* Header Styles */
 header {
     background: rgba(255, 255, 255, 0.95);
@@ -367,6 +370,16 @@ nav {
 
 .feature p {
     color: #6B7280;
+}
+
+.terms {
+    padding: 8rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.terms h1 {
+    text-align: center;
+    margin-bottom: 1rem;
 }
 
 /* Footer */
